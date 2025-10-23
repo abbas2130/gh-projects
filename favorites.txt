@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 Chicken tikka 
 Chicken Malai Boti
 Ice Cream
+=======
+Sholay
+Deewar
+Trishul
+>>>>>>> movies
